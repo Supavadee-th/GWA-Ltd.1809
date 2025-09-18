@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เข้าสู่ระบบ/ลงทะเบียน | GreenWing Advisor</title>
+    <link rel="stylesheet" href="login-style.css">
+</head>
+<body>
+    <div class="login-container">
+        <div id="form-container">
+            <form id="loginForm">
+                <img src="Drone/logoicon.png" alt="GWA Logo" class="login-logo">
+                <h2>Log In</h2>
+                <div class="input-group">
+                    <input type="text" id="loginUsername" placeholder="อีเมล หรือ เบอร์โทรศัพท์" required>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="loginPassword" placeholder="รหัสผ่าน" required>
+                </div>
+                <button type="submit" class="btn-login">Log In</button>
+                <p class="error-message" id="loginErrorMessage"></p>
+                <p class="switch-form">
+                    ยังไม่มีบัญชีใช่ไหม? <a href="#" id="showRegister">Sign Up</a>
+                </p>
+            </form>
+
+            <form id="registerForm" style="display:none;">
+                <img src="Drone/logoicon.png" alt="GWA Logo" class="login-logo">
+                <h2>Sign Up</h2>
+                <div class="input-group">
+                    <input type="text" id="registerUsername" placeholder="อีเมล หรือ เบอร์โทรศัพท์" required>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="registerPassword" placeholder="รหัสผ่าน" required>
+                </div>
+                <button type="submit" class="btn-login">Sign Up</button>
+                <p class="error-message" id="registerErrorMessage"></p>
+                <p class="switch-form">
+                    มีบัญชีอยู่แล้วใช่ไหม? <a href="#" id="showLogin">Log In</a>
+                </p>
+            </form>
+        </div>
+    </div>
+    <script src="login-and-register.js"></script>
+</body>
+</html>

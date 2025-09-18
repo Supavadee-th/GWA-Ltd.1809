@@ -1,0 +1,116 @@
+/* เพิ่มตัวแปรสีเพื่อการจัดการที่ง่ายขึ้น */
+:root {
+    --primary-color: #179c30;
+    --secondary-color: #8fcf64;
+    --background-color-start: #1f3b1f;
+    --background-color-end: #a4e67a;
+    --container-bg-color: rgba(255, 255, 255, 0.9);
+    --text-color: #1f3b1f;
+    --error-color: #dc3545;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, var(--background-color-start), var(--background-color-end));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    transition: background-color 0.5s ease;
+}
+
+.login-container {
+    background: var(--container-bg-color);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3); /* เพิ่มเงาให้ดูมีมิติมากขึ้น */
+    text-align: center;
+    width: 350px;
+    transform: scale(1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.login-container:hover {
+    transform: scale(1.02); /* ขยับกล่องเล็กน้อยเมื่อนำเมาส์ไปชี้ */
+}
+
+.login-logo {
+    height: 80px;
+    margin-bottom: 20px;
+    animation: bounceIn 1s forwards; /* เพิ่มแอนิเมชันให้โลโก้ */
+}
+
+h2 {
+    color: var(--text-color);
+    margin-bottom: 25px;
+    animation: fadeIn 1.5s forwards;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: var(--primary-color); /* เปลี่ยนสีขอบเมื่อโฟกัส */
+}
+
+.btn-login {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-login:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px); /* ปุ่มขยับขึ้นเล็กน้อยเมื่อนำเมาส์ไปชี้ */
+}
+
+.error-message {
+    color: var(--error-color);
+    font-size: 14px;
+    margin-top: 15px;
+    display: none;
+    animation: fadeIn 0.5s forwards;
+}
+
+.form-toggle a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.form-toggle a:hover {
+    color: var(--text-color);
+}
+
+/* Keyframe Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes bounceIn {
+    0% { transform: scale(0.3); opacity: 0; }
+    50% { transform: scale(1.1); opacity: 1; }
+    80% { transform: scale(0.9); }
+    100% { transform: scale(1); }
+}
